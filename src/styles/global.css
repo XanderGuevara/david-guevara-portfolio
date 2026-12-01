@@ -670,7 +670,7 @@ mark {
   will-change: transform;
 }
 
-.hero-brand-card {
+.code-window {
   background: var(--bg-glass-strong);
   border: 1px solid rgba(16, 185, 129, 0.28);
   border-radius: var(--radius-lg);
@@ -682,13 +682,7 @@ mark {
   transition: transform 0.18s ease-out, border-color 0.25s ease;
 }
 
-.hero-brand-image {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.hero-brand-card-header,
+.code-window-header,
 .browser-chrome,
 .console-header {
   display: flex;
@@ -742,7 +736,30 @@ mark {
   white-space: nowrap;
 }
 
-.hero-brand-caption {
+.code-window-body {
+  padding: 1.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  line-height: 1.65;
+  overflow-x: auto;
+  color: #e2e8f0;
+}
+
+.c-comment {
+  color: #64748b;
+  font-style: italic;
+}
+.c-tag {
+  color: #34d399;
+}
+.c-attr {
+  color: #38bdf8;
+}
+.c-str {
+  color: #fcd34d;
+}
+
+.code-window-footer {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -755,7 +772,7 @@ mark {
   color: var(--text-secondary);
 }
 
-.hero-brand-caption strong {
+.code-window-footer strong {
   color: #6ee7b7;
 }
 
