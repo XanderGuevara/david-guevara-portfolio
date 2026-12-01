@@ -1086,6 +1086,10 @@ mark {
   transition: transform 0.2s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
+.suite-card[hidden] {
+  display: none;
+}
+
 .suite-card:hover {
   border-color: var(--border-accent);
   box-shadow: 0 20px 40px -15px rgba(16, 185, 129, 0.18);
