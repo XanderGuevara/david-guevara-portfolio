@@ -230,12 +230,12 @@ const webSuiteItems = [
     </p>
 
     <menu class="suite-filter-bar" aria-label="Filtrar catálogo por industria">
-      <li><button type="button" class="filter-chip is-active" data-filter="all">Todas (5)</button></li>
-      <li><button type="button" class="filter-chip" data-filter="salud">Salud</button></li>
-      <li><button type="button" class="filter-chip" data-filter="gastronomia">Gastronomía</button></li>
-      <li><button type="button" class="filter-chip" data-filter="bienestar">Belleza &amp; Spa</button></li>
-      <li><button type="button" class="filter-chip" data-filter="comunidad">Comunidad</button></li>
-      <li><button type="button" class="filter-chip" data-filter="tecnologia">Tecnología</button></li>
+      <li><button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">Todas (5)</button></li>
+      <li><button type="button" class="filter-chip" data-filter="salud" aria-pressed="false">Salud</button></li>
+      <li><button type="button" class="filter-chip" data-filter="gastronomia" aria-pressed="false">Gastronomía</button></li>
+      <li><button type="button" class="filter-chip" data-filter="bienestar" aria-pressed="false">Belleza &amp; Spa</button></li>
+      <li><button type="button" class="filter-chip" data-filter="comunidad" aria-pressed="false">Comunidad</button></li>
+      <li><button type="button" class="filter-chip" data-filter="tecnologia" aria-pressed="false">Tecnología</button></li>
     </menu>
   </header>
 
@@ -284,8 +284,12 @@ const webSuiteItems = [
 </section>
 
 <script>
-  const filterButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-filter]'));
-  const suiteCards = Array.from(document.querySelectorAll<HTMLElement>('.suite-card[data-category]'));
+  const filterButtons = Array.from(
+    document.querySelectorAll<HTMLButtonElement>('#web-suite .suite-filter-bar [data-filter]'),
+  );
+  const suiteCards = Array.from(
+    document.querySelectorAll<HTMLElement>('#web-suite .suite-card[data-category]'),
+  );
 
   for (const btn of filterButtons) {
     btn.addEventListener('click', () => {
@@ -293,6 +297,7 @@ const webSuiteItems = [
 
       for (const b of filterButtons) {
         b.classList.toggle('is-active', b === btn);
+        b.setAttribute('aria-pressed', String(b === btn));
       }
 
       for (const card of suiteCards) {
