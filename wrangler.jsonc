@@ -1,6 +1,7 @@
 {
   "name": "david-guevara-portfolio",
   "compatibility_date": "2026-11-30",
+  "previews": {},
   "assets": {
     "directory": "./dist"
   }
