@@ -6,9 +6,9 @@ Portafolio personal desarrollado con **Astro** para presentar proyectos, experie
 
 Ingeniero en Sistemas y Redes Informáticas, con preespecialización en Servicios y Soluciones en la Nube (Cloud Computing) y formación en desarrollo web frontend. Tiene experiencia en facturación y atención mayorista, soporte técnico informático y proyectos de desarrollo web.
 
-**Formación:** Ingeniería en Sistemas y Redes Informáticas (Universidad Gerardo Barrios, graduado el 16 de diciembre de 2026); preespecialización en Servicios y Soluciones en la Nube (Cloud Computing, UGB); bootcamp Desarrollador Web Front End — Powered with AI (Academia Kodigo, completado en diciembre de 2026).
+**Formación:** Ingeniería en Sistemas y Redes Informáticas (Universidad Gerardo Barrios, graduado el 16 de diciembre de 2026); preespecialización en Servicios y Soluciones en la Nube (Cloud Computing, UGB); bootcamp Desarrollador Web Front End — Powered with AI (Academia Kodigo, completado en diciembre de 2026), con formación en Bootstrap y React.
 
-**Competencias principales:** HTML5 semántico, organización de proyectos Astro, Git y GitHub. Conocimientos básicos funcionales de JavaScript y trabajo con CSS apoyado por herramientas de inteligencia artificial.
+**Competencias principales:** HTML5 semántico, Astro, Bootstrap, React, Git y GitHub; conocimientos funcionales de JavaScript.
 
 ## Secciones del sitio
 
@@ -25,7 +25,7 @@ La página principal (`src/pages/index.astro`) utiliza componentes independiente
 ## Tecnologías
 
 - Astro 5.
-- HTML5, CSS y JavaScript.
+- HTML5, CSS, Bootstrap, JavaScript y React.
 - Git y GitHub para control de versiones.
 
 El proyecto contiene elementos visuales y efectos de interacción. No se declaran puntuaciones Lighthouse ni tasas de fotogramas sin mediciones reproducibles.
