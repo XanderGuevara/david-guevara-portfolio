@@ -4,7 +4,9 @@ Portafolio personal desarrollado con **Astro** para presentar proyectos, experie
 
 ## Perfil
 
-Profesional formado en Ingeniería en Sistemas y Redes Informáticas, con experiencia en facturación y atención mayorista, soporte técnico informático y proyectos de desarrollo web.
+Ingeniero en Sistemas y Redes Informáticas, con preespecialización en Servicios y Soluciones en la Nube y formación en desarrollo web frontend. Tiene experiencia en facturación y atención mayorista, soporte técnico informático y proyectos de desarrollo web.
+
+**Formación:** Ingeniería en Sistemas y Redes Informáticas (Universidad Gerardo Barrios, graduado el 16 de diciembre de 2026); preespecialización en Servicios y Soluciones en la Nube (UGB); bootcamp Desarrollador Web Front End — Powered with AI (Academia Kodigo, completado en diciembre de 2026).
 
 **Competencias principales:** HTML5 semántico, organización de proyectos Astro, Git y GitHub. Conocimientos básicos funcionales de JavaScript y trabajo con CSS apoyado por herramientas de inteligencia artificial.
 
