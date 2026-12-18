@@ -8,7 +8,7 @@ interface Props {
 
 const {
   title = 'Ing. David Guevara — Ingeniero en Sistemas, Cloud Computing & Astro Web Developer',
-  description = 'Portafolio profesional de David Alexander Guevara: profesional de sistemas y redes informáticas, egresado de Ingeniería en Sistemas y Redes Informáticas, con preespecialización en Cloud Computing y experiencia en soporte TI, operaciones y desarrollo web con Astro.',
+  description = 'Portafolio profesional de David Alexander Guevara: Ingeniero en Sistemas y Redes Informáticas, graduado el 16 de diciembre de 2026; con preespecialización en Servicios y Soluciones en la Nube (Cloud Computing) y bootcamp de Desarrollo Web Front End — Powered with AI, completado en Academia Kodigo.',
 } = Astro.props;
 const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -23,20 +23,21 @@ const schemaData = {
   hasCredential: [
     {
       '@type': 'EducationalOccupationalCredential',
-      name: 'Ingeniería en Sistemas y Redes Informáticas — egresado',
+      name: 'Ingeniería en Sistemas y Redes Informáticas — graduado el 16 de diciembre de 2026',
     },
     {
       '@type': 'EducationalOccupationalCredential',
-      name: 'Preespecialización en Cloud Computing',
+      name: 'Preespecialización en Servicios y Soluciones en la Nube (Cloud Computing)',
     },
     {
       '@type': 'EducationalOccupationalCredential',
-      name: 'Bootcamp de Desarrollo Web Junior — Academia Kodigo, en curso',
+      name: 'Desarrollador Web Front End — Powered with AI, Academia Kodigo, diciembre de 2026',
     },
   ],
   knowsAbout: [
     'Ingeniería en Sistemas',
-    'Cloud Computing & Despliegue en la Nube',
+    'Servicios y Soluciones en la Nube (Cloud Computing)',
+    'Desarrollo Web Front End',
     'Astro Framework',
     'Semantic HTML5',
     'Web Accessibility (WCAG / ARIA)',
