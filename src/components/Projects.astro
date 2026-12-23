@@ -18,35 +18,35 @@ const featuredProjects = [
     parallaxContent: '0.04',
   },
   {
-    id: 'cineverse-buscador-peliculas',
+    id: 'kodigo-music',
     number: '02',
     isFlagship: false,
-    category: 'Aplicación Web // JavaScript & API TMDB',
-    title: 'CineVerse — Buscador de Películas',
+    category: 'Aplicación Musical // React SPA & Vite',
+    title: 'Kodigo Music — Biblioteca Musical',
     challenge:
-      'Crear una experiencia de búsqueda cinematográfica rápida y adaptable, capaz de informar con claridad los estados de carga, resultados vacíos y errores de conexión.',
+      'Crear una aplicación musical de una sola página para explorar canciones, administrar una biblioteca personal y controlar la reproducción desde una interfaz unificada.',
     solution:
-      'Aplicación semántica con HTML5, CSS3 y JavaScript puro que consulta TMDB mediante Fetch API, actualiza el DOM sin recargas y protege la clave mediante un Cloudflare Worker.',
-    metrics: ['Fetch & Async/Await', 'Responsive', 'Cloudflare Worker'],
-    stack: ['HTML5', 'CSS3', 'JavaScript', 'TMDB API', 'Cloudflare Workers'],
-    liveUrl: 'https://github.com/XanderGuevara/cineverse-buscador-peliculas',
+      'SPA desarrollada con React y React Router. Incluye búsqueda y filtros, favoritos, gestión de canciones, reproductor persistente y almacenamiento de la biblioteca en localStorage.',
+    metrics: ['Búsqueda & Filtros', 'Favoritos', 'Persistencia Local'],
+    stack: ['React', 'React Router', 'Vite', 'JavaScript', 'localStorage'],
+    liveUrl: 'https://kodigo-music.alexguevara12715.workers.dev/',
     accent: 'cyan',
     parallaxVisual: '-0.04',
     parallaxContent: '0.03',
   },
   {
-    id: 'proemes',
+    id: 'ppt-arena',
     number: '03',
     isFlagship: false,
-    category: 'Portal Institucional // Astro 5 & Parallax',
-    title: 'PROEMES — Asociación de Profesionales y Empresarios',
+    category: 'Juego Interactivo // React & Bootstrap',
+    title: 'PPT Arena — Piedra, Papel o Tijera',
     challenge:
-      'Unificar la identidad digital de profesionales, empresarios y universitarios en una plataforma ejecutiva con carga instantánea y narrativa visual inmersiva.',
+      'Diseñar una experiencia de juego clara y atractiva para competir contra la CPU, seguir el marcador y revisar las rondas de cada partida.',
     solution:
-      'Arquitectura en Astro 5 con iluminación volumétrica, Parallax fluido a 60fps, optimización WebP automatizada y estructura 100% HTML5 semántica sin etiquetas <div>.',
-    metrics: ['100% Lighthouse', '0 KB JS innecesario', 'WCAG AA Accesible'],
-    stack: ['Astro 5', 'HTML5 Semántico', 'Parallax 60fps', 'CSS Moderno'],
-    liveUrl: 'https://xanderguevara.github.io/proemes-landing/',
+      'Juego desarrollado con React y Vite, con partidas de hasta tres puntos, nombre personalizable, marcador de victorias, derrotas y empates, e historial de rondas.',
+    metrics: ['Partidas a 3 Puntos', 'Marcador en Vivo', 'Historial de Rondas'],
+    stack: ['React', 'React Router', 'Vite', 'Bootstrap', 'JavaScript'],
+    liveUrl: 'https://ppt-arena.alexguevara12715.workers.dev/',
     accent: 'cyan',
     parallaxVisual: '0.06',
     parallaxContent: '-0.04',
@@ -140,7 +140,7 @@ const webSuiteItems = [
                 <i class="dot dot--emerald" />
               </span>
               <small class="browser-url">
-                {project.isFlagship ? 'colegiocrismag.com' : `${project.id}.astro.build`}
+                {project.isFlagship ? 'colegiocrismag.com' : new URL(project.liveUrl).hostname}
               </small>
               {project.isFlagship && <mark class="window-status">★ MEJOR PROYECTO</mark>}
             </header>

@@ -49,8 +49,8 @@ npm run preview
 ## Proyectos para destacar
 
 - [Colegio Crismag](https://colegiocrismag.com) — sitio institucional.
-- [CineVerse — buscador de películas](https://github.com/XanderGuevara/cineverse-buscador-peliculas) — aplicación web con JavaScript, Fetch API y TMDB.
-- [PROEMES — landing page](https://github.com/XanderGuevara/proemes-landing) — proyecto Astro.
+- [Kodigo Music](https://github.com/XanderGuevara/kodigo-music) — aplicación musical SPA con React, biblioteca, búsqueda, favoritos y persistencia local. [Demo](https://kodigo-music.alexguevara12715.workers.dev/).
+- [PPT Arena](https://github.com/XanderGuevara/ppt-arena) — juego de Piedra, Papel o Tijera con React, Vite y Bootstrap. [Demo](https://ppt-arena.alexguevara12715.workers.dev/).
 
 ## Forma de trabajo
 
